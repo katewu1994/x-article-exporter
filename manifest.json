@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "X Article Exporter",
+  "version": "1.0.0",
+  "description": "Export the X Article you are reading as an offline HTML file or a clean PDF. Local only.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://pbs.twimg.com/*", "https://abs.twimg.com/*"],
+  "action": {"default_popup": "popup.html", "default_title": "X Article Exporter", "default_icon": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"}},
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "minimum_chrome_version": "102"
+}
